@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مَوَارِيث | علم وعدل</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav>
+  <h2>مَوَارِيث ✦</h2>
+  <div>
+    <a href="#">الرئيسية</a>
+    <a href="#verses">آيات المواريث</a>
+    <a href="#calculator">الحاسبة</a>
+    <a href="#info">معلومات مهمة</a>
+  </div>
+</nav>
+
+<header>
+  <div class="hero-text">
+    <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <h1>مَوَارِيث</h1>
+    <h2>علمٌ يُنير الطريق وعدلٌ يحفظ الحقوق</h2>
+    <a href="#calculator" class="gold-btn">ابدأ حساب الميراث ▦</a>
+  </div>
+</header>
+
+<section id="verses">
+  <h2 class="section-title">✦ آيات المواريث في القرآن الكريم ✦</h2>
+  <div class="verses">
+    <article>
+      <small>سورة النساء - الآية 11</small>
+      <p>﴿ يُوصِيكُمُ اللَّهُ فِي أَوْلَادِكُمْ لِلذَّكَرِ مِثْلُ حَظِّ الْأُنثَيَيْنِ ﴾</p>
+    </article>
+    <article>
+      <small>سورة النساء - الآية 12</small>
+      <p>﴿ وَلَكُمْ نِصْفُ مَا تَرَكَ أَزْوَاجُكُمْ ﴾</p>
+    </article>
+    <article class="special">
+      <small>سورة النساء - الآية 13</small>
+      <p>﴿ تِلْكَ حُدُودُ اللَّهِ وَمَن يُطِعِ اللَّهَ وَرَسُولَهُ يُدْخِلْهُ جَنَّاتٍ ﴾</p>
+    </article>
+    <article>
+      <small>سورة النساء - الآية 14</small>
+      <p>﴿ وَمَن يَعْصِ اللَّهَ وَرَسُولَهُ وَيَتَعَدَّ حُدُودَهُ يُدْخِلْهُ نَارًا ﴾</p>
+    </article>
+  </div>
+</section>
+
+<section class="main-content">
+
+  <aside class="hadith" id="info">
+    <h2>✦ من السنة النبوية ✦</h2>
+    <p>قال رسول الله ﷺ:</p>
+    <blockquote>
+      «أَلْحِقُوا الْفَرَائِضَ بِأَهْلِهَا، فَمَا بَقِيَ فَلِأَوْلَى رَجُلٍ ذَكَرٍ»
+    </blockquote>
+    <small>رواه البخاري ومسلم</small>
+  </aside>
+
+  <section class="calculator" id="calculator">
+    <h2>✦ حاسبة المواريث الشرعية ✦</h2>
+    <p class="hint">أدخلي بيانات الورثة لحساب الأنصبة</p>
+
+    <div class="fields">
+      <div>
+        <label>قيمة التركة بالجنيه</label>
+        <input id="money" type="number" placeholder="مثال: 120000">
+      </div>
+
+      <div>
+        <label>المتوفى</label>
+        <select id="deceased">
+          <option value="male">رجل</option>
+          <option value="female">امرأة</option>
+        </select>
+      </div>
+
+      <div>
+        <label>الزوج أو الزوجة</label>
+        <select id="spouse">
+          <option value="none">لا يوجد</option>
+          <option value="wife">زوجة</option>
+          <option value="husband">زوج</option>
+        </select>
+      </div>
+
+      <div>
+        <label>عدد الأبناء الذكور</label>
+        <input id="sons" type="number" min="1" value="1">
+      </div>
+
+      <div>
+        <label>عدد البنات</label>
+        <input id="daughters" type="number" min="0" value="0">
+      </div>
+
+      <div class="checks">
+        <label><input id="father" type="checkbox"> الأب موجود</label>
+        <label><input id="mother" type="checkbox"> الأم موجودة</label>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button onclick="calculate()">احسب الأنصبة ▦</button>
+      <button class="reset" onclick="resetForm()">إعادة ضبط ↻</button>
+    </div>
+
+    <div id="result">
+      <h3>نتيجة الحساب</h3>
+      ستظهر تفاصيل الميراث هنا
+    </div>
+    <p class="warning">⚠️ حاسبة تعليمية لحالات محددة، وليست فتوى أو بديلًا عن مراجعة متخصص في علم الفرائض.</p>
+  </section>
+
+  <aside class="scales">
+    <div class="scales-content">
+      <span>⚖</span>
+      <h2>العدل أساس الحقوق</h2>
+      <p>علم الفرائض أمانة</p>
+    </div>
+  </aside>
+
+</section>
+
+<footer>
+  <h2>مَوَارِيث ✦</h2>
+  <p>العلم بالفرائض أمانة .. والعدل أساس الحقوق</p>
+  <small>جميع الحقوق محفوظة © 2026</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
